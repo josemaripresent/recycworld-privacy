@@ -91,19 +91,25 @@ La primera vez que abres el juego, una **pantalla neutral** pregunta tu grupo de
 - En el **Espacio Económico Europeo, el Reino Unido y Suiza**, el juego usa la **plataforma de mensajes de usuario de Google (UMP)** para pedir tu consentimiento, cuando la normativa lo exige, antes de pedir anuncios.
 - La UMP se comunica con Google para saber si hace falta mostrar el formulario, y **guarda tu elección en el dispositivo**.
 - A los **menores de 16 años** y a quien no indica su edad se les marca como «menores de la edad de consentimiento». Es más protector que el mínimo legal en España (14 años).
-- Puedes **cambiar tu elección en cualquier momento** borrando los datos del juego (apartado 3): la próxima vez que lo abras se te volverá a preguntar.
+- Puedes **cambiar tu elección en cualquier momento** en *Pausa → Privacidad de los anuncios*. Si en tu región no hace falta, el juego te lo indica.
 - **Tu elección no cambia el juego.** Solo cambia cómo son los anuncios o si se muestran. Sin conexión no hay anuncios.
 
-## 8. Menores
+## 8. Compartir y valorar
+
+- En el menú de pausa, **solo si indicaste 13 años o más**, aparecen los botones *Compartir* y *Valorar*. Nunca a menores de 13 ni a quien no indicó su edad.
+- *Compartir* abre el menú de compartir de Android con un mensaje y el enlace del juego en Google Play. Tú eliges la app y el destinatario; el mensaje no lleva ningún dato tuyo y nosotros no sabemos si lo has compartido.
+- *Valorar* abre la valoración integrada de Google Play, o la ficha del juego si no está disponible. La puntuación y el comentario los gestiona **Google Play** según sus normas; nosotros no sabemos si has valorado. No hay ninguna recompensa por valorar ni por compartir.
+
+## 9. Menores
 
 - El juego está pensado para **todos los públicos, incluidos los menores de 13 años**.
 - **Nosotros no recogemos datos personales de los menores** ni de nadie, salvo el correo de quien nos escribe (apartado 4).
 - El SDK de Google recoge los datos técnicos del apartado 5 **también cuando juega un menor**. Para ellos, los anuncios se piden siempre con **tratamiento infantil** y contenido **G** (apartado 6).
-- El juego no tiene chat ni perfiles, no pide valoraciones y no permite compartir información con otros usuarios.
+- El juego no muestra a los menores de 13 los botones de compartir y valorar, no tiene chat ni perfiles y no permite compartir información con otros usuarios.
 - Los anuncios con recompensa siempre son opcionales.
 - **Madres, padres y tutores:** si tenéis cualquier duda o queréis que eliminemos un correo que nos haya enviado un menor, escribidnos a [arrowfinishsupport@gmail.com](mailto:arrowfinishsupport@gmail.com).
 
-## 9. Bases legales
+## 10. Bases legales
 
 **Lo que hacemos nosotros:**
 
@@ -112,39 +118,42 @@ La primera vez que abres el juego, una **pantalla neutral** pregunta tu grupo de
 | Guardar en tu dispositivo la partida y los ajustes | Es necesario para prestarte el juego que usas |
 | Guardar en tu dispositivo el grupo de edad y usarlo para configurar los anuncios | Nuestro interés legítimo en proteger a los menores y cumplir las normas de Google Play para familias |
 | Incluir el SDK de Google y permitir que envíe datos para mostrar anuncios, en el EEE, el Reino Unido y Suiza | Tu **consentimiento**, recogido con la herramienta de Google (apartado 7), cuando la normativa lo exige. Puedes retirarlo cuando quieras |
-| Mostrar anuncios para financiar un juego gratuito, en los casos en que la normativa no exige consentimiento | Nuestro interés legítimo, con las garantías de los apartados 6 y 8 |
+| Mostrar anuncios para financiar un juego gratuito, en los casos en que la normativa no exige consentimiento | Nuestro interés legítimo, con las garantías de los apartados 6 y 9 |
 | Responder a tu correo | Tu solicitud y nuestro interés legítimo en atenderte |
 
 **Lo que hace Google:** Google decide sus propias bases legales para tratar los datos que recibe, y las explica en su [política de privacidad](https://policies.google.com/privacy).
 
-## 10. Transferencias internacionales
+## 11. Transferencias internacionales
 
 Google puede tratar los datos fuera del Espacio Económico Europeo, por ejemplo en Estados Unidos. Google indica que para ello se acoge al Marco de Privacidad de Datos UE-EE. UU. y usa cláusulas contractuales tipo cuando son necesarias ([más información](https://policies.google.com/privacy/frameworks)).
 
-## 11. Conservación
+## 12. Conservación
 
 - **Datos del dispositivo:** hasta que desinstales el juego o borres sus datos.
 - **Datos de Google:** según sus reglas de conservación. Google indica, por ejemplo, que anonimiza los datos publicitarios de sus registros eliminando parte de la dirección IP a los 9 meses y la información de las cookies a los 18 meses ([más información](https://policies.google.com/technologies/retention)). Puedes gestionar la información asociada a tu cuenta de Google en [https://myaccount.google.com](https://myaccount.google.com).
 - **Correos de soporte:** el tiempo necesario para atender tu consulta y, después, solo mientras sea necesario para cumplir obligaciones legales.
 
-## 12. Tus derechos
+## 13. Tus derechos
 
 Según el Reglamento General de Protección de Datos (RGPD) y la ley española (LOPDGDD), puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y **retirar tu consentimiento** en cualquier momento.
 
 - **Datos del dispositivo:** puedes borrarlos tú mismo (apartado 3).
 - **Correos de soporte:** escríbenos a [**arrowfinishsupport@gmail.com**](mailto:arrowfinishsupport@gmail.com).
 - **Datos publicitarios:** los trata **Google** como responsable independiente; nosotros no los recibimos ni podemos borrarlos. Ejerce tus derechos directamente ante Google, como explica su [política de privacidad](https://policies.google.com/privacy), y gestiona tu información en [https://myaccount.google.com](https://myaccount.google.com). Puedes restablecer o eliminar el ID de publicidad en los ajustes de Android. Si nos escribes, te ayudamos a encontrar la vía.
+- Puedes cambiar el consentimiento de los anuncios en *Pausa → Privacidad de los anuncios*.
 - Puedes reclamar ante la **Agencia Española de Protección de Datos** ([https://www.aepd.es](https://www.aepd.es)).
 
-## 13. Enlaces externos
+## 14. Enlaces externos
 
+- Desde el menú de pausa, el juego puede abrir esta política en el navegador.
+- *Valorar* puede abrir la ficha del juego en Google Play, y *Compartir*, la app que elijas.
 - Al tocar un anuncio se pueden abrir páginas o apps de los anunciantes, con sus propias políticas.
 
-## 14. Cambios en esta política
+## 15. Cambios en esta política
 
 Si una nueva versión del juego cambia algo que afecte a tus datos, actualizaremos esta página y su fecha antes de publicarla.
 
-## 15. Contacto
+## 16. Contacto
 
 José María Jiménez Cabrero · Daimiel, Ciudad Real, España · [arrowfinishsupport@gmail.com](mailto:arrowfinishsupport@gmail.com)
 
